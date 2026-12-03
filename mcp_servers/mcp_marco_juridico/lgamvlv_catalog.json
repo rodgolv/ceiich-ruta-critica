@@ -1,0 +1,99 @@
+{
+  "law_name": "Ley General de Acceso de las Mujeres a una Vida Libre de Violencia (LGAMVLV)",
+  "non_revictimization_principle": {
+    "article": "Artículos 5 Fracc. VIII, 18 y 52 LGAMVLV",
+    "summary": "Obligación de todas las autoridades de evitar la revictimización secundaria, recibiendo la relatoría sellada sin someter a la usuaria a interrogatorios repetitivos o estigmatizantes."
+  },
+  "protection_orders": {
+    "article": "Artículos 27 a 34 Ter LGAMVLV",
+    "summary": "Las órdenes de protección de emergencia y preventivas son personalísimas, de urgente aplicación y deben otorgarse de oficio o a petición en un plazo no mayor a 4 horas (inmediatas en riesgo feminicida)."
+  },
+  "formats": {
+    "F-CON-01": {
+      "code": "F-CON-01",
+      "title": "Formato de Orientación y Canalización Administrativa / Conciliación Municipal",
+      "authority": "Juzgado Cívico / Instancia Municipal de las Mujeres",
+      "legal_scope": "Aplicable exclusivamente en incidencias comunitarias o administrativas de bajo riesgo NO constitutivas de delito y sin relación de violencia familiar, física, sexual, patrimonial o feminicida."
+    },
+    "F-DEN-02": {
+      "code": "F-DEN-02",
+      "title": "Formato Único de Denuncia y Solicitud de Órdenes de Protección en Fiscalía",
+      "authority": "Fiscalía Especializada en Delitos de Género / Agencia del Ministerio Público en CJM",
+      "legal_scope": "Obligatorio ante hechos posiblemente constitutivos de delito o violencia familiar, física, sexual, patrimonial, económica, digital, vicaria o feminicida. Conforme al Artículo 8 Fracc. IV de la LGAMVLV, queda estrictamente PROHIBIDA la conciliación o mediación con la persona agresora."
+    }
+  },
+  "violence_types": {
+    "psicologica": {
+      "label": "Violencia Psicológica",
+      "articles": ["Artículo 6 Fracción I LGAMVLV"],
+      "description": "Cualquier acto u omisión que dañe la estabilidad psicológica: negligencia, abandono, descuido reiterado, celotipia, insultos, humillaciones, devaluación, marginación, indiferencia, comparaciones destructivas, rechazo, restricción a la autodeterminación y amenazas.",
+      "requires_fiscalia": false
+    },
+    "fisica": {
+      "label": "Violencia Física",
+      "articles": ["Artículo 6 Fracción II LGAMVLV"],
+      "description": "Cualquier acto que inflige daño no accidental, usando la fuerza física o algún tipo de arma, objeto, ácido o sustancia corrosiva que pueda provocar o no lesiones ya sean internas, externas o ambas.",
+      "requires_fiscalia": true
+    },
+    "patrimonial": {
+      "label": "Violencia Patrimonial",
+      "articles": ["Artículo 6 Fracción III LGAMVLV"],
+      "description": "Cualquier acto u omisión que afecta la supervivencia de la víctima: transformación, sustracción, destrucción, retención o distracción de objetos, documentos personales, bienes y valores, derechos patrimoniales o recursos económicos.",
+      "requires_fiscalia": true
+    },
+    "economica": {
+      "label": "Violencia Económica",
+      "articles": ["Artículo 6 Fracción IV LGAMVLV"],
+      "description": "Toda acción u omisión del agresor que afecta la supervivencia económica de la víctima a través de limitaciones encaminadas a controlar el ingreso de sus percepciones económicas o percepción de un salario menor por igual trabajo.",
+      "requires_fiscalia": true
+    },
+    "sexual": {
+      "label": "Violencia Sexual",
+      "articles": ["Artículo 6 Fracción V LGAMVLV", "NOM-046-SSA2-2005"],
+      "description": "Cualquier acto que degrada o daña el cuerpo y/o la sexualidad de la víctima y que por tanto atenta contra su libertad, dignidad e integridad física. Activa atención médica inmediata NOM-046 sin condicionamiento a denuncia previa.",
+      "requires_fiscalia": true
+    },
+    "vicaria": {
+      "label": "Violencia Vicaria",
+      "articles": ["Artículo 6 Fracción VI LGAMVLV"],
+      "description": "Cualquier acto u omisión que, con el objetivo de causar perjuicio o daño a las mujeres, se dirige contra las hijas y/o hijos, familiares o personas allegadas.",
+      "requires_fiscalia": true
+    },
+    "digital": {
+      "label": "Violencia Digital y Mediática (Ley Olimpia)",
+      "articles": ["Artículos 20 Quáter, 20 Quinquies y 20 Sexies LGAMVLV"],
+      "description": "Toda acción dolosa realizada mediante el uso de tecnologías de la información y la comunicación por la que se exponga, distribuya, difunda, exhiba, transmita, comercialice o comparta contenido íntimo sexual sin consentimiento o que cause daño psicológico/seguridad.",
+      "requires_fiscalia": true
+    },
+    "familiar": {
+      "label": "Violencia en el Ámbito Familiar",
+      "articles": ["Artículos 7, 8 y 9 LGAMVLV"],
+      "description": "Acto abusivo de poder u omisión intencional dirigido a dominar, someter, controlar o agredir dentro o fuera del domicilio familiar con parentesco o relación de pareja/convivencia. Prohibida toda conciliación (Art. 8 Fracc. IV).",
+      "requires_fiscalia": true
+    },
+    "laboral_docente": {
+      "label": "Violencia Laboral y Docente",
+      "articles": ["Artículos 10, 11, 12, 13 y 14 LGAMVLV"],
+      "description": "Abuso de poder que daña la autoestima, salud, integridad, libertad y seguridad de la víctima e impide su desarrollo en vínculos laborales, docentes o académicos (incluye hostigamiento y acoso sexual).",
+      "requires_fiscalia": true
+    },
+    "comunitaria": {
+      "label": "Violencia en la Comunidad",
+      "articles": ["Artículos 16 y 17 LGAMVLV"],
+      "description": "Actos individuales o colectivos que transgreden derechos fundamentales de las mujeres y propician su denigración, discriminación, marginación o exclusión en el ámbito público.",
+      "requires_fiscalia": false
+    },
+    "institucional": {
+      "label": "Violencia Institucional",
+      "articles": ["Artículos 18, 19 y 20 LGAMVLV"],
+      "description": "Actos u omisiones de las y los servidores públicos que discriminen o tengan como fin dilatar, obstaculizar o impedir el goce y ejercicio de los derechos humanos de las mujeres y su acceso a la justicia.",
+      "requires_fiscalia": true
+    },
+    "feminicida": {
+      "label": "Violencia Feminicida (Riesgo Crítico)",
+      "articles": ["Artículo 21 LGAMVLV", "Artículo 325 Código Penal Federal"],
+      "description": "Forma extrema de violencia de género contra las mujeres, conformada por el conjunto de conductas misóginas que pueden conllevar impunidad y culminar en homicidio u otras formas de muerte violenta de mujeres.",
+      "requires_fiscalia": true
+    }
+  }
+}

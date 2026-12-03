@@ -1,0 +1,80 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: ceiich_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-ceiich_app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_onprem}
+      POSTGRES_DB: ${POSTGRES_DB:-ceiich_custodia}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-ceiich_app} -d ${POSTGRES_DB:-ceiich_custodia}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - ceiich_internal
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ceiich_ruta_api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-ceiich_app}:${POSTGRES_PASSWORD:-change_me_onprem}@db:5432/${POSTGRES_DB:-ceiich_custodia}
+      IMMUTABLE_VAULT_DIR: /app/storage/immutable_vault
+      SEALED_PDF_DIR: /app/storage/sealed_pdfs
+      MOCK_LLM: ${MOCK_LLM:-true}
+    ports:
+      - "8000:8000"
+    volumes:
+      - immutable_vault:/app/storage/immutable_vault
+      - sealed_pdfs:/app/storage/sealed_pdfs
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - ceiich_internal
+
+  batch_anonymizer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ceiich_batch_anonymizer
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-ceiich_app}:${POSTGRES_PASSWORD:-change_me_onprem}@db:5432/${POSTGRES_DB:-ceiich_custodia}
+      IMMUTABLE_VAULT_DIR: /app/storage/immutable_vault
+      SEALED_PDF_DIR: /app/storage/sealed_pdfs
+    volumes:
+      - immutable_vault:/app/storage/immutable_vault:ro
+      - sealed_pdfs:/app/storage/sealed_pdfs
+    # Ejecutable bajo demanda o mediante cron del host on-premise:
+    # docker compose --profile batch run --rm batch_anonymizer
+    profiles:
+      - batch
+    command: ["python", "-m", "batch.anonymize_pipeline"]
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - ceiich_internal
+
+volumes:
+  postgres_data:
+  immutable_vault:
+  sealed_pdfs:
+
+networks:
+  ceiich_internal:
+    driver: bridge

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+storage/immutable_vault/*
+!storage/immutable_vault/.gitkeep
+storage/sealed_pdfs/*
+!storage/sealed_pdfs/.gitkeep
+storage/*.db
+storage/*.db-journal

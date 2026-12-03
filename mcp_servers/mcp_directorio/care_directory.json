@@ -1,0 +1,132 @@
+{
+  "emergency_national": {
+    "emergency_line": "911 (Emergencias Nacionales - Protocolo Género)",
+    "unam_emergency": "55-5616-1922 / 55-5616-0967 (Central de Atención de Emergencias UNAM)",
+    "linea_mujeres": "55-5658-1111 (*765 SOS Mujeres CDMX / Línea Sin Violencia 800-108-4053)"
+  },
+  "municipalities": {
+    "coyoacan": {
+      "display_name": "Coyoacán (CDMX / Entorno Ciudad Universitaria UNAM)",
+      "health_centers": [
+        {
+          "name": "Centro de Salud T-III Dr. Gustavo A. Rovirosa Pérez (Aplicación NOM-046)",
+          "address": "San Gabriel 517, Pedregal de Santa Úrsula, Coyoacán, CDMX",
+          "phone": "55-5618-2462",
+          "services": ["Valoración médica sin denuncia previa", "Profilaxis NOM-046-SSA2-2005", "Certificado de integridad física"]
+        },
+        {
+          "name": "Dirección General de Atención a la Salud (DGAS - Centro Médico Universitario UNAM)",
+          "address": "Circuito Escolar s/n, Ciudad Universitaria, Coyoacán, CDMX",
+          "phone": "55-5622-0140",
+          "services": ["Urgencias médicas comunidad universitaria", "Primeros auxilios médicos y referencia"]
+        }
+      ],
+      "psychological_support": [
+        {
+          "name": "Defensoría de los Derechos Universitarios, Igualdad y Atención de la Violencia de Género (UNAM)",
+          "address": "Edificio D, Nivel Rampa, Circuito Exterior, Ciudad Universitaria, Coyoacán",
+          "phone": "55-5622-6220",
+          "services": ["Contención psicológica especializada", "Acompañamiento jurídico universitario", "Medidas urgentes de protección académica/laboral"]
+        },
+        {
+          "name": "Unidad Territorial de Atención y Prevención de la Violencia de Género LUNA Coyoacán",
+          "address": "Caballo Calco 22, Villa Coyoacán, CDMX",
+          "phone": "55-5554-1902",
+          "services": ["Psicología clínica con perspectiva de género", "Trabajo social y plan de seguridad"]
+        }
+      ],
+      "cjm": [
+        {
+          "name": "Centro de Justicia para las Mujeres (CJM) Sede Azcapotzalco / Magdalena Contreras (Cobertura Sur CDMX)",
+          "address": "Av. San Jerónimo 2625, San Bernabé Ocotepec, CDMX",
+          "phone": "55-5345-5228",
+          "services": ["Estancia temporal de emergencia", "Ministerio Público en sitio", "Empoderamiento y asesoría victimal integral"]
+        }
+      ],
+      "fiscalias": [
+        {
+          "name": "Fiscalía de Investigación del Delito de Violencia Familiar / Agencia Especializada COY-4 (FGJCDMX)",
+          "address": "Tecualiapan s/n esq. Zompantitla, Col. Romero de Terreros, Coyoacán, CDMX",
+          "phone": "55-5200-9000",
+          "services": ["Recepción de denuncia F-DEN-02 con cadena de custodia", "Solicitud inmediata de Órdenes de Protección"]
+        },
+        {
+          "name": "Fiscalía Especializada para la Investigación del Delito de Feminicidio (FGJCDMX)",
+          "address": "Gral. Gabriel Hernández 56, Doctores, Cuauhtémoc, CDMX",
+          "phone": "55-5345-5000",
+          "services": ["Atención urgente 24/7 ante riesgo feminicida o tentativa", "Policía de Investigación especializada"]
+        }
+      ]
+    },
+    "ecatepec": {
+      "display_name": "Ecatepec de Morelos (Estado de México - Municipio con Alerta de Violencia de Género)",
+      "health_centers": [
+        {
+          "name": "Hospital General de Ecatepec Las Américas (ISEM - Módulo NOM-046)",
+          "address": "Av. Simón Bolívar s/n, Fracc. Las Américas, Ecatepec, Estado de México",
+          "phone": "55-5776-5055",
+          "services": ["Urgencias gineco-obstétricas y traumatológicas", "Kit de profilaxis NOM-046"]
+        }
+      ],
+      "psychological_support": [
+        {
+          "name": "Unidad de Atención a Mujeres en Situación de Violencia (UNAMUVI Ecatepec)",
+          "address": "Palacio Municipal s/n, San Cristóbal Centro, Ecatepec, Edomex",
+          "phone": "55-5836-1500",
+          "services": ["Intervención en crisis", "Acompañamiento psicológico gratuito"]
+        }
+      ],
+      "cjm": [
+        {
+          "name": "Centro de Justicia para las Mujeres (CJM) Ecatepec - FGJEM",
+          "address": "Calle Chulavista s/n, Col. El Mirador, Ecatepec de Morelos, Edomex",
+          "phone": "55-1545-0350",
+          "services": ["Refugio temporal", "MP Especializado 24h", "Médico legista y psicología pericial sin revictimización"]
+        }
+      ],
+      "fiscalias": [
+        {
+          "name": "Fiscalía Central para la Atención de Delitos Vinculados a la Violencia de Género (FGJEM - Sede Ecatepec)",
+          "address": "Av. Morelos Ote. esq. Jaime Nunó, San Cristóbal, Ecatepec, Edomex",
+          "phone": "800-702-8770",
+          "services": ["Recepción de denuncia F-DEN-02", "Activación de Patrulla Rosa / Célula de Género"]
+        }
+      ]
+    },
+    "default": {
+      "display_name": "Zona Metropolitana / Cobertura General Simulada",
+      "health_centers": [
+        {
+          "name": "Hospital General Regional más cercano (Módulo de Violencia de Género NOM-046)",
+          "address": "Acudir al área de Urgencias indicando atención bajo NOM-046-SSA2-2005",
+          "phone": "800-628-3762",
+          "services": ["Atención médica urgente gratuita", "Certificación de lesiones y profilaxis"]
+        }
+      ],
+      "psychological_support": [
+        {
+          "name": "Línea Nacional contra la Violencia y Atención Psicológica en Crisis",
+          "address": "Atención telefónica y canalización presencial 24/7",
+          "phone": "800-911-2000",
+          "services": ["Primeros auxilios psicológicos", "Plan de seguridad personalizado"]
+        }
+      ],
+      "cjm": [
+        {
+          "name": "Red Nacional de Centros de Justicia para las Mujeres (CONAVIM)",
+          "address": "Sede estatal más próxima al municipio reportado",
+          "phone": "55-5209-8800",
+          "services": ["Atención interdisciplinaria integral bajo un mismo techo"]
+        }
+      ],
+      "fiscalias": [
+        {
+          "name": "Fiscalía Especializada en Delitos por Razón de Género y Violencia Familiar",
+          "address": "Agencia del Ministerio Público Especializada de la entidad",
+          "phone": "911",
+          "services": ["Recepción de expediente sellado F-DEN-02", "Medidas cautelares y órdenes de protección"]
+        }
+      ]
+    }
+  }
+}

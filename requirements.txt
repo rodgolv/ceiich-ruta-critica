@@ -1,0 +1,28 @@
+# Web API & Validation
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.5.0,<3.0.0
+
+# AI Orchestration & Vertex AI
+langgraph>=0.2.35,<1.0.0
+langchain-core>=0.3.10,<1.0.0
+langchain-google-vertexai>=2.0.0,<3.0.0
+
+# Isolated Tools (Model Context Protocol)
+mcp>=1.2.0,<2.0.0
+
+# Document & QR Token Generation
+reportlab>=4.2.0,<5.0.0
+qrcode[pil]>=7.4.2,<9.0.0
+Pillow>=10.4.0,<12.0.0
+
+# Persistence (PostgreSQL On-Premise & SQLite Local MVP)
+SQLAlchemy>=2.0.35,<3.0.0
+psycopg2-binary>=2.9.9,<3.0.0
+
+# Testing & HTTP Client
+pytest>=8.3.0,<9.0.0
+pytest-asyncio>=0.24.0,<1.0.0
+httpx>=0.27.2,<1.0.0
+pypdf>=5.0.0,<6.0.0
